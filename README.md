@@ -4,6 +4,8 @@ Este proyecto fue desarrollado como parte del Sprint 7 del curso de Data Scienti
 
 La aplicación permite a los usuarios generar gráficos de manera dinámica para analizar la distribución del kilometraje de los vehículos y la relación entre el odómetro y el precio.
 
+https://project-kirios.onrender.com
+
 ## Funcionalidades
 
 La aplicación web permite visualizar datos de vehículos mediante gráficos interactivos.
@@ -15,3 +17,5 @@ La interfaz incluye un botón que, al hacer clic, genera un **histograma** que m
 ### Gráfico de dispersión: Odómetro vs. Precio
 
 La aplicación también cuenta con un segundo botón que, al hacer clic, genera un **gráfico de dispersión** que representa la relación entre el **odómetro** y el **precio** de los vehículos. Este gráfico permite identificar posibles tendencias o correlaciones entre el kilometraje y el precio de venta.
+
+https://project-kirios.onrender.com
